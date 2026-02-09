@@ -1,8 +1,8 @@
 class Calculator:
  def add(self, a, b):
  return a + b
- def subtract(self, a, b):
- return a - b
+ def subtract(self, subtract_a, subtract_b):
+    return subtract_a - subtract_b
  def multiply(self, a, b):
  return a * b
  def divide(self, a, b):
