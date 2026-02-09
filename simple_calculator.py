@@ -1,6 +1,6 @@
 class Calculator:
- def add(self, a, b):
- return a + b
+ def add(self, add_a, add_b):
+    return add_a + add_b
  def subtract(self, a, b):
  return a - b
  def multiply(self, a, b):
