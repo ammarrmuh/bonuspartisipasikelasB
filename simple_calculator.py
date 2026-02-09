@@ -7,9 +7,9 @@ class Calculator:
     return a * b
  def divide(self, a, b):
     return a / b
- def modulo(self, a, b):
+ def Modulo(self, a, b):
     return a % b
- def Power(self, a, b):
+ def power(self, a, b):
     return a ** b
 
 if __name__ == "__main__":
