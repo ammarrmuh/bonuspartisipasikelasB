@@ -3,8 +3,8 @@ class Calculator:
  return a + b
  def subtract(self, a, b):
  return a - b
- def multiply(self, a, b):
- return a * b
+ def multiply(self, multiply_a, multiply_b):
+    return multiply_a * multiply_b
  def divide(self, a, b):
  return a / b
  def modulo(self, a, b):
